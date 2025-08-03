@@ -1,0 +1,34 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# uv / virtual-env
+.venv/
+.uv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# pytest / coverage
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+
+# Streamlit & logs
+.streamlit/
+*.log
+
+# Docker
+.dockerignore
+
+# misc
+*.bak
+*.tmp
+.env
